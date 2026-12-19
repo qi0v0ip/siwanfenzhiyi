@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "四万分之一 · 抽卡助手",
+  "version": "1.0.0",
+  "description": "秘技面板：奖杯一键全满 229/229、指定出货、全量 41899 张、自定义等级。仅对 ani.linxy.dev 生效。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://ani.linxy.dev/*",
+        "https://*.linxy.dev/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
